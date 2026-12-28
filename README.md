@@ -1,0 +1,1 @@
+# alquran-privacy-policy
