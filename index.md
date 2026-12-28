@@ -1,4 +1,4 @@
-# Privacy Policy — Al-Qur’an
+# Privacy Policy — Al-Quran
 
 Effective Date: December 28, 2026
 
